@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text font-sans antialiased;
+    background-color: theme('colors.background');
+    color: theme('colors.text');
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block px-6 py-3 bg-cta text-black rounded-md font-semibold tracking-wide uppercase transition-transform duration-fast hover:translate-y-[-2px] hover:shadow-soft active:translate-y-0 focus:outline-none focus:ring-4 focus:ring-cta/20;
+  }
+
+  .glass-card {
+    @apply bg-surface border border-transparent backdrop-blur-sm rounded-lg p-6 transition-shadow duration-200 hover:shadow-soft-md;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track { background: theme('colors.background'); }
+::-webkit-scrollbar-thumb { background: theme('colors.muted'); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: theme('colors.secondary'); }
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* Focus visible */
+.focus-ring:focus-visible { outline: 3px solid rgba(45,52,54,0.12); outline-offset: 2px; }

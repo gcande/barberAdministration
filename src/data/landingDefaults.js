@@ -1,0 +1,156 @@
+export const landingDefaults = {
+  hero: {
+    eyebrow: "Establecida en 2024",
+    title: "ESTILO. PRECISION. ACTITUD.",
+    highlightedWord: "PRECISION.",
+    description:
+      "Cortes de alto nivel para hombres que valoran la excelencia. Experimenta el arte de la barberia premium en el corazon de la ciudad.",
+    primaryCta: "Reservar Cita",
+    secondaryCta: "Ver Servicios",
+    image:
+      "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2074&auto=format&fit=crop",
+  },
+  services: [
+    {
+      id: "corte",
+      title: "Corte Clasico",
+      price: "$25",
+      time: "45 min",
+      desc: "El corte tradicional perfeccionado con tecnicas modernas.",
+      icon: "scissors",
+      image: "https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?q=80&w=2070",
+    },
+    {
+      id: "fade",
+      title: "Fade Moderno",
+      price: "$30",
+      time: "60 min",
+      desc: "Degradados precisos con acabados nitidos y estilo urbano.",
+      icon: "zap",
+      image: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=2070",
+    },
+    {
+      id: "barba",
+      title: "Barba Premium",
+      price: "$15",
+      time: "30 min",
+      desc: "Perfilado, hidratacion y toalla caliente para tu barba.",
+      icon: "shield",
+      image: "https://images.unsplash.com/photo-1590540179852-2110a54f813a?q=80&w=2070",
+    },
+    {
+      id: "shave",
+      title: "Afeitado Tradicional",
+      price: "$20",
+      time: "40 min",
+      desc: "Experiencia clasica con navaja libre y productos organicos.",
+      icon: "star",
+      image: "https://images.unsplash.com/photo-1512690196236-d5a74e54f590?q=80&w=2070",
+    },
+    {
+      id: "capilar",
+      title: "Tratamiento Capilar",
+      price: "$40",
+      time: "45 min",
+      desc: "Revitaliza tu cabello con productos de alta gama.",
+      icon: "clock",
+      image: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1976",
+    },
+    {
+      id: "vip",
+      title: "Servicio VIP",
+      price: "$60",
+      time: "90 min",
+      desc: "Corte, barba y tratamiento facial con bebida de cortesia.",
+      icon: "crown",
+      image: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2074",
+    },
+  ],
+  team: [
+    {
+      id: "marco",
+      name: "Marco 'The Blade'",
+      role: "Fundador & Master Barber",
+      image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070",
+      bio: "Mas de 15 anos perfeccionando el arte del afeitado clasico.",
+      instagram: "#",
+      twitter: "#",
+    },
+    {
+      id: "lucas",
+      name: "Lucas 'Fade Master'",
+      role: "Especialista en Degradados",
+      image: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=2070",
+      bio: "Experto en las ultimas tendencias y estilos urbanos de alta precision.",
+      instagram: "#",
+      twitter: "#",
+    },
+    {
+      id: "elias",
+      name: "Elias Craft",
+      role: "Especialista en Barba",
+      image: "https://images.unsplash.com/photo-1590540179852-2110a54f813a?q=80&w=2070",
+      bio: "Apasionado por el grooming masculino y el cuidado de la piel.",
+      instagram: "#",
+      twitter: "#",
+    },
+  ],
+  pricing: [
+    { id: "cabello", item: "Corte de Cabello", price: "$25" },
+    { id: "combo", item: "Corte + Barba", price: "$35" },
+    { id: "degradado", item: "Degradado (Fade)", price: "$30" },
+    { id: "barba", item: "Arreglo de Barba", price: "$15" },
+    { id: "navaja", item: "Afeitado con Navaja", price: "$20" },
+    { id: "facial", item: "Tratamiento Facial", price: "$25" },
+    { id: "tinte", item: "Tinte / Camuflaje", price: "$40" },
+    { id: "real", item: "Paquete Real (Todo incluido)", price: "$75" },
+  ],
+  testimonials: [
+    {
+      id: "roberto",
+      name: "Roberto Sanchez",
+      comment:
+        "La mejor barberia en la que he estado. Marco tiene una atencion al detalle impresionante. El ambiente es increiblemente sofisticado.",
+      rating: 5,
+    },
+    {
+      id: "javier",
+      name: "Javier Mendoza",
+      comment:
+        "El fade que me hizo Lucas es perfeccion pura. Nunca me habian cortado el pelo con tanta precision. Totalmente recomendado!",
+      rating: 5,
+    },
+    {
+      id: "carlos",
+      name: "Carlos Ruiz",
+      comment:
+        "El servicio VIP vale cada centavo. Es como un spa para hombres. Sales renovado y con un estilo impecable.",
+      rating: 5,
+    },
+  ],
+  footer: {
+    brand: "ROYALGENTLEMEN",
+    description:
+      "Elevando el estandar del grooming masculino. Creemos que cada hombre merece una experiencia de lujo y un estilo que refleje su verdadera actitud.",
+    address: "Av. de la Elegancia 123, Distrito Premium, Ciudad Capital.",
+    phone: "+57 (300) 123-4567",
+    email: "contacto@royalgentlemen.com",
+    hours: [
+      { label: "Lunes - Viernes", value: "09:00 - 21:00" },
+      { label: "Sabado", value: "08:00 - 20:00" },
+      { label: "Domingo", value: "CERRADO" },
+    ],
+    instagram: "#",
+    facebook: "#",
+    twitter: "#",
+  },
+};
+
+export const sectionLabels = {
+  hero: "Hero principal",
+  services: "Servicios",
+  team: "Barberos",
+  pricing: "Precios",
+  testimonials: "Testimonios",
+  footer: "Contacto y footer",
+};
